@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Перевірка Cookie";
+}
+
+<div class="container mt-4">
+    <h2>Результат перевірки Cookies</h2>
+    <hr />
+
+    @if (!string.IsNullOrEmpty(ViewBag.CookieValue))
+    {
+        <div class="alert alert-success">
+            <h4>Cookie знайдено! 🎉</h4>
+            <p><strong>Значення:</strong> @ViewBag.CookieValue</p>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning">
+            <h4>Cookie відсутній</h4>
+            <p>Схоже, що Cookie ще не було створено.</p>
+        </div>
+    }
+
+    <a href="/Home/Index" class="btn btn-secondary mt-3">Повернутися до форми</a>
+</div>

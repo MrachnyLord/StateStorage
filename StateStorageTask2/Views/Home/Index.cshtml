@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container mt-4">
+    <h2>Створити та зберегти Cookie</h2>
+    <hr />
+
+    <form method="post" action="/Home/SetCookie">
+        <div class="form-group mb-3">
+            <label for="cookieValue" class="form-label">Значення для збереження:</label>
+            <input type="text" id="cookieValue" name="cookieValue" class="form-control" required placeholder="Введіть будь-який текст..." />
+        </div>
+
+        <div class="form-group mb-3">
+            <label for="expirationDate" class="form-label">Дата та час старіння (Expires):</label>
+            <input type="datetime-local" id="expirationDate" name="expirationDate" class="form-control" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Зберегти в Cookies</button>
+    </form>
+</div>

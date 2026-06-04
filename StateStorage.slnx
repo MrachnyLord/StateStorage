@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StateStorage/StateStorage.csproj" />
+  <Project Path="StateStorageTask2/StateStorageTask2.csproj" />
+</Solution>
